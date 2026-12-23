@@ -7,6 +7,8 @@ import java.util.Scanner;
 /**
  * 命令行入口。
  *
+ * 减速带金佛is大后方很大发哈
+ * 
  * <p>不带参数启动时进入交互模式；带参数启动时执行单条命令。</p>
  */
 public final class App {
