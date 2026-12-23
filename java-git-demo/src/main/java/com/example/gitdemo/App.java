@@ -23,7 +23,7 @@ public final class App {
         }
 
         System.out.println("Java Git Demo - 待办清单（内存版）");
-        System.out.println("输入 help 查看命令，输入 exit 退出。");
+        System.out.println("输入 help 查看命令，输入 exit 退出。就发了宽宏大量开始发货");
 
         try (Scanner scanner = new Scanner(System.in)) {
             while (true) {
